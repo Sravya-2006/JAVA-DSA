@@ -1,0 +1,16 @@
+public class Main
+{
+	public static void main(String[] args) {
+	    int [] arr={1,1,2,2,2,3,3,4};
+	    int low=0;                                               IF IT IS UNSORTED THEN ADD Arrays.sort(arr);
+	    for(int high=1;high<arr.length;high++){
+	        if (arr[low]!=arr[high]){
+	            low++;
+	            arr[slow]=arr[high];
+	        }
+	    }
+	    for(int i=0;i<=low;i++){
+	        System.out.print(arr[i]+" ");
+	    }
+	}
+}
